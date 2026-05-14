@@ -1,4 +1,4 @@
-KMP Algorithm (Knuth–Morris–Pratt)
+# KMP Algorithm (Knuth–Morris–Pratt)
 
 Most important for interviews.
 
